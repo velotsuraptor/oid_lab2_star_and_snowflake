@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# Env / secrets
+.env
+
+# data
+transactions_data.csv
+lab2/transactions_data.csv
